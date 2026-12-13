@@ -1,0 +1,1 @@
+{"slug":"rowdovetail","title":"RowDovetail · Compare two spreadsheets by ID","description":"Compare CSV, Excel, TSV and JSON files in your browser. Match rows by one or more columns, see each cell change and export the results. Files stay on your device.","entries":{"parser":"lib/background.ts"}}

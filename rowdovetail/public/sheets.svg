@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="174" viewBox="0 0 362 174" fill="none">
+<defs>
+ <g id="sheet"><rect x="0" y="8" width="177" height="107" rx="10" fill="#cad4ff" stroke="#203675" stroke-width="2.4"/><rect x="0" y="4" width="177" height="107" rx="10" fill="#e6ebff" stroke="#203675" stroke-width="2.4"/><rect width="177" height="107" rx="10" fill="#fff" stroke="#203675" stroke-width="2.4"/>
+ <path d="M1 19v-8q0-10 10-10h155q10 0 10 10v8z" fill="#3454eb"/><g fill="#fff"><circle cx="12" cy="10" r="2.5"/><circle cx="21" cy="10" r="2.5"/><circle cx="30" cy="10" r="2.5"/></g>
+ <path d="M14 33h148m-148 20h148m-148 20h148m-148 20h148M44 27v72m68-72v72" stroke="#d4def6" stroke-width="1.6"/>
+ <path d="M16 43h17m22 0h44m26 0h22M16 63h11m28 0h31m39 0h35M16 83h16m23 0h39m31 0h27" stroke="#6e7ca9" stroke-linecap="round" stroke-width="4.7"/>
+ </g>
+ <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a7b4d9"/></pattern>
+</defs>
+<ellipse cx="182" cy="104" rx="173" ry="64" fill="url(#dots)"/>
+<g transform="translate(21 42) rotate(-10 90 54)"><use href="#sheet"/><rect x="9" y="54" width="160" height="18" rx="3" fill="#ffb9ab"/><path d="M16 63h11m28 0h31m39 0h35" stroke="#c64536" stroke-linecap="round" stroke-width="4.7"/>
+<rect x="-15" y="48" width="31" height="31" rx="8" fill="#ff765e" stroke="#203675" stroke-width="2.2"/><path d="M-6 63.5H7" stroke="white" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(146 25) rotate(9 90 54)"><use href="#sheet"/><rect x="9" y="34" width="160" height="18" rx="3" fill="#c8f695"/><path d="M16 43h17m22 0h44m26 0h22" stroke="#257a42" stroke-linecap="round" stroke-width="4.7"/>
+<rect x="159" y="26" width="35" height="35" rx="8" fill="#b8f87b" stroke="#203675" stroke-width="2.2"/><path d="M169 43.5h15m-7.5-7.5v15" stroke="#172f4c" stroke-width="4" stroke-linecap="round"/></g>
+<path d="m53 24-5-12m-4 17-13-4m295 91 8 9m-14-3 2 11m10-26 11 4" stroke="#405cdc" stroke-linecap="round" stroke-width="3"/>
+<path d="m121 10 2.5 8.5L132 21l-8.5 2.5L121 32l-2.5-8.5L110 21l8.5-2.5z" fill="#4761ec"/>
+<path d="m348 23 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#f89357"/>
+</svg>
